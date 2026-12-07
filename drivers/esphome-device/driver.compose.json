@@ -212,7 +212,22 @@
       "ApolloAutomation.RLY-1_BLE": "Apollo Automation",
       "ApolloAutomation.TEMP-1": "Apollo Automation",
       "ApolloAutomation.TEMP_PRO-1-ETH": "Apollo Automation",
-      "ApolloAutomation.TEMP_PRO-1-W": "Apollo Automation"
+      "ApolloAutomation.TEMP_PRO-1-W": "Apollo Automation",
+      "Sensy-One.E1 Pro Multi Sense": "SENSY-ONE",
+      "Sensy-One.S1 Basic": "SENSY-ONE",
+      "Sensy-One.S1 Pro Multi Sense": "SENSY-ONE",
+      "sensy-one.AirDot": "SENSY-ONE",
+      "smarthomeshop.ceilsense": "SmartHomeShop.io",
+      "smarthomeshop.ceilsense_pro_v1": "SmartHomeShop.io",
+      "smarthomeshop.p1meterkit": "SmartHomeShop.io",
+      "smarthomeshop.ultimatesensor": "SmartHomeShop.io",
+      "smarthomeshop.ultimatesensor_mini": "SmartHomeShop.io",
+      "smarthomeshop.ultimatesensor_mini_beta": "SmartHomeShop.io",
+      "smarthomeshop.ultimatesensor_mini_v2": "SmartHomeShop.io",
+      "smarthomeshop.ultimatesensor_v2": "SmartHomeShop.io",
+      "smarthomeshop.waterflowkit": "SmartHomeShop.io",
+      "smarthomeshop.watermeterkit": "SmartHomeShop.io",
+      "smarthomeshop.waterp1meterkit": "SmartHomeShop.io"
     }
   },
   "settings": [
