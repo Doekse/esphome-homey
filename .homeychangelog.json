@@ -1,4 +1,7 @@
 {
+  "0.6.1": {
+    "en": "Devices reconnect more reliably, and SENSY-ONE and SmartHomeShop.io devices now point you to their own Homey app"
+  },
   "0.6.0": {
     "en": "Sensors no longer show up as switches, fan oscillation uses Homey's own control, and covers and media players now show when they are closed or on"
   },
