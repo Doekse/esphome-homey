@@ -47,7 +47,6 @@
     "url": "https://github.com/Doekse/esphome-homey/issues"
   },
   "pythonPackages": [
-    "aioesphomeapi>=46.37.0",
     "homey-esphomedriver>=0.6.1,<0.7"
   ]
 }
