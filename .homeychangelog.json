@@ -1,4 +1,7 @@
 {
+  "0.6.2": {
+    "en": "Updated the dependencies"
+  },
   "0.6.1": {
     "en": "Devices reconnect more reliably, and SENSY-ONE and SmartHomeShop.io devices now point you to their own Homey app"
   },
